@@ -3,6 +3,6 @@ The second step in the data-reduction is to correct ion-counts for measured back
   
 ---   
 ## Calamari CSV (SQUID_02…)  
-In Calamari, these calculations culminate in the Calamari CSV file ‘SQUID_02…”, which is an array matching the contents of the ‘total [mass] cts/sec’ columns within the StandardData and SampleData worksheets of a SQUID-workbook. The output has one row per analysis, and one column per species. Its structure is described in detail [**here**](https://github.com/CIRDLES/ET_Redux/wiki/Calamari-Reports-Documentation#squid_02_nuclidecps_perspot.  
+In Calamari, these calculations culminate in the Calamari CSV file ‘SQUID_02…”, which is an array matching the contents of the ‘total [mass] cts/sec’ columns within the StandardData and SampleData worksheets of a SQUID-workbook. The output has one row per analysis, and one column per species. Its structure is described in detail [**here**](https://github.com/CIRDLES/ET_Redux/wiki/Calamari-Reports-Documentation#squid_02_nuclidecps_perspot).  
    
 Value-by-value comparisons of the Step 2 outputs from SQUID 2.50 and Calamari for a specified demonstration XML file are documented at Synthesis of Steps 1–4… below.
