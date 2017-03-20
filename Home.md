@@ -10,6 +10,7 @@ In 2015-2016, GA collaborated with CIRDLES (the Cyber Infrastructure Research an
    
 At the SHRIMP Workshop, GA and CIRDLES proposed a SHRIMP community-driven (and community-funded) collaborative project to pursue the reimplementation of the Excel-based SQUID 2.50 into a Java-based “SQUID 3.0”. This concept was approved by the assembled SHRIMP community, and in October 2016, GA circulated an initial [**Project Update**](https://www.dropbox.com/s/epc8cas3pik1xfy/SQUID3.0%20Project%20Update%20Oct%202016.pdf?dl=0), providing background and rationale for the project, detailing the benefits envisaged, and proposing both a governance framework and a quantum for funding by the international network of SHRIMP laboratories.  
    
+---   
 ## Aims  
 The aim of this project is to take SQUID 2.50 from its outdated and unsupported Excel 2003 platform, and develop an open-source, platform-independent re-implementation in Java. As part of this process, both the Java code and the data-processing algorithms (as implemented in SQUID 2.50 using Microsoft VBA) will be documented, to facilitate future refinement and improvement.  
    
