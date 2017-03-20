@@ -145,4 +145,4 @@ This too is arranged as 6-column blocks, with the ‘ratios of interest’ in th
 * Rows 304–365 are exactly analogous to LinReg_CorrelErrors rows 32–100 in all respects: see description above. Note that the values in LinReg_DeletePoint!B346:B347,B353:355,B364:365 are harvested by LinReg_CorrelErrors for the DeletePoint summary, where they appear at LinReg_CorrelErrors!F104:F110. This is the end of the LinReg_DeletePoint routine; return to the [**remaining description of LinReg_CorrelErrors**](https://github.com/CIRDLES/Squid/wiki/F.-Step-4:-Mean-ratio-of-spot#optional-linreg_deletepoint-excursion) above.  
   
 ---   
-Next: [**G. Synthesis of Steps 1–4: Cell-by-cell comparisons of SQUID 2.50 and Calamari output**](https://github.com/CIRDLES/Squid/wiki/G.-Synthesis-of-Steps-1%E2%80%934#synthesis-of-steps-14-cell-by-cell-comparisons-of-squid-250-and-calamari-output) 
+**Next:** [**G. Synthesis of Steps 1–4: Cell-by-cell comparisons of SQUID 2.50 and Calamari output**](https://github.com/CIRDLES/Squid/wiki/G.-Synthesis-of-Steps-1%E2%80%934#synthesis-of-steps-14-cell-by-cell-comparisons-of-squid-250-and-calamari-output) 
