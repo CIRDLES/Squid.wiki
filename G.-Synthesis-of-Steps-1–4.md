@@ -1,5 +1,5 @@
 ## Synthesis of Steps 1–4: Cell-by-cell comparisons of SQUID 2.50 and Calamari output  
-This multi-sheet Excel workbook [**100142_G6147_SBM_LinReg_SQUIDvCalamari..xls**](https://www.dropbox.com/s/o4vmsvmbfmvxp47/100142_G6147_SBM_LinReg_SQUIDvCalamari.xls?dl=0) contains the results of a direct comparison between a SQUID workbook and the corresponding Calamari reports (SQUID_01 to SQUID_04 inclusive). The focus here is to prove that Calamari replicates the SQUID calculations as faithfully as possible. The relevant parameters are:  
+This multi-sheet Excel workbook ([**100142_G6147_SBM_LinReg_SQUIDvCalamari..xls**](https://www.dropbox.com/s/o4vmsvmbfmvxp47/100142_G6147_SBM_LinReg_SQUIDvCalamari.xls?dl=0)) contains the results of a direct comparison between a SQUID workbook and the corresponding Calamari reports (SQUID_01 to SQUID_04 inclusive). The focus here is to prove that Calamari replicates the SQUID calculations as faithfully as possible. The relevant parameters are:  
   
 * Example XML file = 100142…  
 * SBM normalised = YES  
