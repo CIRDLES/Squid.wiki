@@ -14,10 +14,10 @@ In brief, moving from the parsed XML file to this worksheet involves determining
 1. a robust mean value for SBM counts, and  
 1. a mean (either robust or arithmetic, depending principally on count-rate) and +/- 1sigma value for species-specific counts, incorporating a correction for deadtime in the ion counter (i.e. electron multiplier).  
    
-These calculations (which commence with the Preliminary calculations documented above) are outlined in detail [**here**](https://github.com/CIRDLES/ET_Redux/wiki/SHRIMP:-Step-1).  
+These calculations (which commence with the Preliminary calculations described above) are documented in detail [**here**](https://github.com/CIRDLES/ET_Redux/wiki/SHRIMP:-Step-1).  
    
 ---   
 ## Calamari CSV (SQUID_01…)  
-In Calamari, these calculations culminate in the Calamari CSV file ‘SQUID_01…”, which is an array matching as closely as possible the ‘condensed PD/XML’ worksheet of a SQUID-workbook (which usually takes the name of the machine-data file created by the SHRIMP control software). The CSV has one row per scan, and 5 columns per species (one for each key attribute of ‘total counts at peak’ as described in detail [**here**](https://github.com/CIRDLES/ET_Redux/wiki/Calamari-Reports-Documentation#squid_01_totalcounts_ionsandsbm_perscan).  
+In Calamari, these calculations culminate in the Calamari CSV file ‘SQUID_01…”, which is an array matching as closely as possible the ‘condensed PD/XML’ worksheet of a SQUID-workbook (which usually takes the name of the machine-data file created by the SHRIMP control software). The CSV has one row per scan, and 5 columns per species (one for each key attribute of ‘total counts at peak’, as described in detail [**here**](https://github.com/CIRDLES/ET_Redux/wiki/Calamari-Reports-Documentation#squid_01_totalcounts_ionsandsbm_perscan)).  
   
 Value-by-value comparisons of the Step 1 outputs from SQUID 2.50 and Calamari for a specified demonstration XML file are documented at Synthesis of Steps 1–4… below.
