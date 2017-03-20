@@ -53,11 +53,6 @@ All six CSV files are placed inside a folder named '[YYYYMMDD-HH24MISS][X][Y]', 
 In turn, this folder is placed inside another folder named the same as the Prawn XML file, without the '.csv' extension.  
    
 All report folders are included inside the user's choice of a CalamariReports folder, which defaults to a folder names 'CalamariReports_v[CalamariVersionNumber]', in the same folder as the Calamari '.jar' file that is executing the analysis.  
-
-Next: [**A. Software Development: Calamari**](https://github.com/CIRDLES/Squid/wiki/A.-Software-Development:-Calamari#what-is-calamari)  
-[**B. Preliminary: Total ion counts and total SBM counts**](https://github.com/CIRDLES/Squid/wiki/B.-Preliminary:-'Total-counts'#total-ion-counts-and-total-sbm-counts)  
-[**C. Step 1: Transform XML into condensed and reformatted 'total counts at peak' worksheet**](https://github.com/CIRDLES/Squid/wiki/C.-Step-1:-Transform-XML#step-1-transform-xml-into-condensed-and-reformatted-total-counts-at-peak-worksheet)  
-[**D. Step 2: Background- and SBM zero-corrections, and 'total CPS' columns**](https://github.com/CIRDLES/Squid/wiki/D.-Step-2:-Background-corrections#step-2-background--and-sbm-zero-corrections-and-total-cps-columns)  
-[**E. Step 3: Calculation of interpolated ratios of measured species**](https://github.com/CIRDLES/Squid/wiki/E.-Step-3:-Interpolated-ratios#calculation-of-interpolated-ratios-of-measured-species)  
-[**F. Step 4: Calculation of 'mean' ratio for each measured species for each analysis**](https://github.com/CIRDLES/Squid/wiki/F.-Step-4:-Mean-ratio-of-spot#calculation-of-mean-ratio-for-each-measured-species-for-each-analysis)  
-[**G. Synthesis of Steps 1–4: Cell-by-cell comparisons of SQUID 2.50 and Calamari output**](https://github.com/CIRDLES/Squid/wiki/G.-Synthesis-of-Steps-1%E2%80%934#synthesis-of-steps-14-cell-by-cell-comparisons-of-squid-250-and-calamari-output)  
+   
+---   
+**Next:** [**B. Preliminary: Total ion counts and total SBM counts**](https://github.com/CIRDLES/Squid/wiki/B.-Preliminary:-'Total-counts'#total-ion-counts-and-total-sbm-counts)  
