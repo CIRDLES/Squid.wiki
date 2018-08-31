@@ -6,7 +6,8 @@ Tutorial Session: SQUID 3.0 <img src="https://github.com/CIRDLES/DRAKE/blob/mast
 ##  16:20-18:00 Seminar room, Gyeongju National Museum
 ###  Reservation required and participants should bring their own laptop computer
 
-### Pre-workshop tasks for participants - Note: we will also provide these files at the workshop:
+### Pre-workshop tasks for participants:
+#### Note: we will also provide these files at the workshop:
 1. Download and install <a href="http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html" target="_blank">Java 1.8</a>.
 2. Download and save the latest Squid ".jar" file from here.
 3. Download and save the latest ET_Redux ".jar" file from here.
