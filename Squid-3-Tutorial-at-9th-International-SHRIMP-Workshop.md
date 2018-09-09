@@ -12,3 +12,4 @@ Tutorial Session: SQUID 3.0 <img src="https://github.com/CIRDLES/DRAKE/blob/mast
 2. Download and save the latest Squid ".jar" file from <a href="https://github.com/CIRDLES/Squid/releases" target="_blank">here</a>.
 3. Download and save the latest ET_Redux ".jar" file from <a href="https://github.com/CIRDLES/ET_Redux/releases" target="_blank">here</a>.  
 4. Watch our small collection of videos on expression building <a href="https://www.youtube.com/channel/UCC6iRpem2LkdozahaIphXTg/playlists" target="_blank">here</a>.
+5. The full contents of the thumb-drive we will make available are <a href="https://drive.google.com/open?id=1RwoWDdEAhc7TRzF8OZ7dtQQ5FYQ6rZNz" target="_blank">here</a>.  
