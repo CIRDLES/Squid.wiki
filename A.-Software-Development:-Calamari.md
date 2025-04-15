@@ -32,8 +32,8 @@ In order to use Calamari, you will need the following:
 * Launch Calamari by double-clicking the ".jar" file. If it won't open, be sure to associate the ".jar" extension with the java runtime. Otherwise, open a terminal window, navigate to the folder with the ".jar" file, type: "java -jar %the name of your calamari jar file%" and press the Return key.  
 * Click the "Select Prawn XML File" button and you will be given the choice of two example XML files (although you are welcome to try your own Prawn XML file if you believe it conforms to the guidelines above):  
          
-    - 100142_G6147_10111109.43.xml = 10-peak zircon (mass 196-270, background is third mass-station)  
-    - GA6030_070322.xml = 9-peak zircon (mass 196-254, background is third mass-station)  
+    - 100142_G6147_10111109.43.xml = 10-peak zircon (mass 196-270, background is third mass-station), also available here: [**100142_G6147_10111109.43_original.zip**](https://drive.google.com/file/d/1J3H30_HOf45KVDfA4kkxaFbiQv8g0sSG/view?usp=drive_link)  
+    - GA6030_070322.xml = 9-peak zircon (mass 196-254, background is third mass-station), also available here: [**GA6030_070322.zip**](https://drive.google.com/file/d/1pNth-1vY_EpWxqxUTt-ugi6DagLceJLt/view?usp=drive_link)  
        
 * The default location for the Reports folder is adjacent to the Calamari ".jar" file.  
 * Specify the three fundamental user-defined parameters for the earliest stages of data-processing:  
