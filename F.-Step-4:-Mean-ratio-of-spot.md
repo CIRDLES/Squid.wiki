@@ -18,8 +18,10 @@ In Calamari, these calculations culminate in the Calamari CSV file ‘SQUID_04�
 Value-by-value comparisons of the Step 4 outputs from SQUID 2.50 and Calamari for a specified demonstration XML file are documented at Synthesis of Steps 1–4… below.  
   
 ---   
-## Replication (in XLS) of Steps 3 and 4 from Step 1: isotopic ratios (s ‘spot average’ and ‘linear regression’) for a single spot
-This Excel workbook ([**100142_OG1.7_SpotAvg_LinReg.xls**](https://www.dropbox.com/s/mmflicnf9a1yson/100142_OG1.7_SpotAvg_LinReg.xls?dl=0)) contains ‘longhand’ working of VBA code **for a single analysis** (in this case OG1.7.1.1, from session 100142), dealing specifically with the case SBM-normalisation = YES. It replicates the Dodson interpolation process for each ‘ratio of interest’, and replicates the ‘spot-ratio’ calculation process for **both** LinReg and SpotAvg (including the run-through of the ‘DeletePoint’ process).  
+## Replication (in XLS) of Steps 3 and 4 from Step 1: isotopic ratios (as ‘spot average’ and ‘linear regression’) for a single spot
+Excel workbook ‘100142_OG1.7_SpotAvg_LinReg’ contains ‘longhand’ working of VBA code **for a single analysis** (in this case OG1.7.1.1, from session 100142), dealing specifically with the case SBM-normalisation = YES. It replicates the Dodson interpolation process for each ‘ratio of interest’, and replicates the ‘spot-ratio’ calculation process for **both** LinReg and SpotAvg (including the run-through of the ‘DeletePoint’ process). 
+
+(**As of April 2025**, there are two versions of ‘100142_OG1.7_SpotAvg_LinReg’: the [**XLSX**](https://docs.google.com/spreadsheets/d/1XfQz16OeenH8SPESRcYgJPLEseJ3oYHd/edit?usp=drive_link&ouid=106656370360370170974&rtpof=true&sd=true) has a last-modified date close to the original draft of this documentation, whereas the [**XLS**](https://docs.google.com/spreadsheets/d/1Zeaue3r1yi8jNx0UVh42SJgXM1_yG1eD/edit?usp=drive_link&ouid=106656370360370170974&rtpof=true&sd=true) has a last-modified date some 9 months later, which is 3 months later than the latest contemporary edit of this wiki page. It is likely that the XLSX file-contents are the best match to this documentation.)
    
 From left to right:  
    
