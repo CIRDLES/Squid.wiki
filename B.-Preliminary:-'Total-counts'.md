@@ -13,7 +13,7 @@ These SQUID 2.50 calculations were elucidated and emulated using two CSVs (Check
    
 ---   
 ## Replication (in XLS) of Tukey’s Biweight, using Calamari input  
-The Tukey’s Biweight algorithm (as implemented in Isoplot) is iterative, and operates either until a test for convergence is passed, or 101 iterations have been completed (whichever comes first). The iterated calculations are hand-worked in this Excel workbook ([**Handworked_Biweight_10dataPoints.xls**](https://www.dropbox.com/s/7biabu8w9n46oxw/Handworked_Biweight_10dataPoints.xls?dl=0)) which, for convenience, has been customised to operate on input sets of **exactly** 10 data-points. The XLS already contains worked examples of the application to a set of ion-count integrations and a set of SBM integration, but can be applied to other inputs as follows:  
+The Tukey’s Biweight algorithm (as implemented in Isoplot) is iterative, and operates either until a test for convergence is passed, or 101 iterations have been completed (whichever comes first). The iterated calculations are hand-worked in this Excel workbook ([**Handworked_Biweight_10dataPoints.xls**](https://docs.google.com/spreadsheets/d/1E2rZ7hKYz4OfYUoiC5K5JMCW_wdESvNy/edit?usp=drive_link&ouid=106656370360370170974&rtpof=true&sd=true)) which, for convenience, has been customised to operate on input sets of **exactly** 10 data-points. The XLS already contains worked examples of the application to a set of ion-count integrations and a set of SBM integration, but can be applied to other inputs as follows:  
   
 * Paste (as Values) the 10 integrations of interest into the column of 10 yellow cells in column B (B9:B18).  
 * Specify the desired tuning factor (6 or 9 **only**) in the isolated yellow cell B7.  
@@ -27,7 +27,7 @@ Press Calculate Now (F9) and look at the output data lower in columns A–B. Not
    
 ---   
 ## Replication (in XLS) of Poisson outlier identification and rejection for low ion-count species, using Calamari input  
-This Excel workbook ([**100142_FullCheck_Sub100Medians.xls**](https://www.dropbox.com/s/fv30352534n3ena/100142_FullCheck_Sub100Medians.xls?dl=0)) shows detailed working of the Poisson assessment routine in SQUID 2.50, for ion counts where the median of the 10 integrations <= 100. The relevant XML file is ‘100142…’, and these calculations are upstream (and independent) of any other user-defined parameters.  
+This Excel workbook ([**100142_FullCheck_Sub100Medians.xls**](https://docs.google.com/spreadsheets/d/1xokrbsL423IQt7eBR2GvekhXME9vJNc4/edit?usp=drive_link&ouid=106656370360370170974&rtpof=true&sd=true)) shows detailed working of the Poisson assessment routine in SQUID 2.50, for ion counts where the median of the 10 integrations <= 100. The relevant XML file is ‘100142…’, and these calculations are upstream (and independent) of any other user-defined parameters.  
   
 Sheet ‘Poisson’ simply contains the hard-wired upper (ArrU) and lower (ArrL) c95% limits for all the integers between 0 and 100, as hard-wired in SQUID 2.50. Note the anomalies at the lower end of the scale: the upper c95% limit for a value of 0 (= 6) was arbitrarily chosen. It means the outlier-threshold when the median is 0 is much higher than when the median is 1, or 2.  
   
